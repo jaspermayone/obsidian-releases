@@ -23121,6 +23121,13 @@
     "repo": "caduct-3ateuhuk/obsidian-yandex-calendar-integration"
   },
   {
+    "id": "coherence-wizard",
+    "name": "Coherence Wizard",
+    "author": "coherence-wizard",
+    "description": "Organize, summarize, split, merge, and refine notes with Ollama and bulk file tools. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "coherence-wizard/Coherence-Wizard"
+  },
+  {
     "id": "charted-roots",
     "name": "Charted Roots",
     "author": "John Banister",
@@ -31360,13 +31367,6 @@
     "repo": "gapmiss/find-n-replace"
   },
   {
-    "id": "typst-book-preview",
-    "name": "Typster",
-    "author": "Wilbur",
-    "description": "Compile Typst files, preview PDFs, and add source-mode Typst formatting and template tools. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "wilbursalazar/typst-book-preview"
-  },
-  {
     "id": "supsync",
     "name": "SupSync",
     "author": "Jesús García",
@@ -33598,13 +33598,6 @@
     "author": "citrusrenegade",
     "description": "Track enabled and disabled subscriptions, yearly totals, and cached favicons. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "citrusrenegade/subscription-calculator-obsidian"
-  },
-  {
-    "id": "stonegate",
-    "name": "StoneGate",
-    "author": "𝐚𝐛𝐝𝐨𝐮 | 𝐳𝐞𝐱",
-    "description": "Lock screen protection for your vault - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "zexorion/StoneGate-plugin"
   },
   {
     "id": "synapse-ai",
@@ -75075,6 +75068,13 @@
     "repo": "gooozmen/quick-link-cards"
   },
   {
+    "id": "gridboard",
+    "name": "Grid Board",
+    "author": "Ivan Sushkin",
+    "description": "See your notes and their links on a grid, grouped by folder. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ivansushkin/obsidian-gridboard-graph"
+  },
+  {
     "id": "ja-auto-title",
     "name": "Japanese Auto Title",
     "author": "KT",
@@ -87486,13 +87486,6 @@
     "repo": "timothystevendowns/obsidian-worldkeep"
   },
   {
-    "id": "spectralab-tw",
-    "name": "SpectraLab TW",
-    "author": "壹貓",
-    "description": "Import processed Bruker 1D NMR data read-only, then pick peaks, integrate, analyse multiplets, assign structures and write research notes offline. Traditional Chinese interface. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "ttiipp123/spectralab-tw"
-  },
-  {
     "id": "sync-cockpit",
     "name": "Sync Cockpit",
     "author": "DevidCode",
@@ -88137,6 +88130,13 @@
     "repo": "huskyhao/privacy-lens"
   },
   {
+    "id": "daycal",
+    "name": "DayCal",
+    "author": "roguetheman",
+    "description": "View, search and edit your Google Calendar events on desktop and mobile, and make notes from them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "anirudhchinthakindi/daycal"
+  },
+  {
     "id": "xingzhi",
     "name": "Xingzhi",
     "author": "蜗牛",
@@ -88515,6 +88515,13 @@
     "repo": "geomaker/passdock"
   },
   {
+    "id": "texforge",
+    "name": "TeXForge",
+    "author": "Tosin",
+    "description": "Overleaf-style LaTeX editor: edit .tex files, compile locally, inline errors, autocomplete, live PDF preview with SyncTeX. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "momento-potsi/TexForge-Plugin"
+  },
+  {
     "id": "code-spine",
     "name": "Code Spine",
     "author": "rhino-ty",
@@ -88732,10 +88739,45 @@
     "repo": "patthawee21/Nexus-OS"
   },
   {
-    "id": "mote",
-    "name": "mote",
+    "id": "plumb",
+    "name": "Plumb",
+    "author": "Kyle",
+    "description": "Turn static PDFs into finely typeset, living documents with figures, equations, and formatting via Marker, and question, condense, or annotate PDFs and Markdown notes with AI tutoring in the marginalia and in the page using your local CLI. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kyhurley1/plumb"
+  },
+  {
+    "id": "jotmere",
+    "name": "Jotmere",
     "author": "Neuroblue",
     "description": "Capture short notes as cards in monthly Markdown files, organize them with tags, and revisit them on a daily activity map. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "bluestar-34/mote"
+    "repo": "bluestar-34/jotmere"
+  },
+  {
+    "id": "freeform-home",
+    "name": "Freeform Home",
+    "author": "jelly",
+    "description": "A Hearth-inspired freeform home board: draggable, resizable folder cards, quick links, recent files and a Markdown-synced task list. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "tyxiumud/freeform-home"
+  },
+  {
+    "id": "lifein-media",
+    "name": "Lifein Media",
+    "author": "Lifein",
+    "description": "Turn your book and movie notes into a personal media center with shelves, statistics, annual reviews, and embeddable views. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ichris007/Lifein-Media"
+  },
+  {
+    "id": "forge-dash",
+    "name": "Forge Dash",
+    "author": "Kevin Xie",
+    "description": "Workspace dashboard, favorites, smart search, synced vault to-dos, Zettelkasten auto-IDs, slash commands, and two-way Google Calendar sync. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "kvx-dev/Forge"
+  },
+  {
+    "id": "monmot",
+    "name": "Monmot",
+    "author": "monmot",
+    "description": "Send the vocabulary in a note to a Monmot collection, and save a word you select while reading. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "ignsm/monmot-obsidian"
   }
 ]
