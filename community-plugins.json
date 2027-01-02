@@ -32378,7 +32378,7 @@
     "id": "editorialist",
     "name": "Editorialist",
     "author": "Eric R Taylor",
-    "description": "Bring in an editor’s Word file or a review an AI has formatted, decide every change scene by scene, then send your replies back. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Feedback and line editing workflows across your notes tailored for long form writers. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ericrhystaylor/Editorialist"
   },
   {
@@ -36622,13 +36622,6 @@
     "author": "Aiken Lin",
     "description": "Keep note filenames aligned with the first H1 — automatically and safely. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "aiken884/obsidian-h1aligner"
-  },
-  {
-    "id": "obsyncian",
-    "name": "Syncian",
-    "author": "Almas Abulkhairov",
-    "description": "End-to-end encrypted vault sync for desktop and mobile, with nothing to host. Files up to 25, 100 or 250 MB by plan. Requires a paid Obsyncian plan, by card or crypto. First day free. - This plugin has not been manually reviewed by Obsidian staff.",
-    "repo": "aabulkhairov/obsyncian"
   },
   {
     "id": "folder-limit",
@@ -43921,7 +43914,7 @@
     "id": "sync-engine",
     "name": "Sync Engine",
     "author": "Hēsperus",
-    "description": "The extensible vault synchronization engine: Fast · Free · Reliable. Supports WebDAV, S3, Google Drive, and Dropbox. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "The extensible vault synchronization engine: Fast · Free · Reliable. Supports WebDAV, S3, Google Drive, Dropbox, and Yandex Disk. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hesprs/sync-engine"
   },
   {
@@ -87069,7 +87062,7 @@
     "id": "agent-file-check",
     "name": "Agent File Check",
     "author": "machinebout",
-    "description": "Check CLAUDE.md and AGENTS.md files for broken imports, quoted or backslash paths, and files that are too long. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Check Claude Code and other agent instruction files (CLAUDE.md, AGENTS.md, GEMINI.md, Cursor rules) for broken imports, quoted or backslash paths, long files and rules that never load. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "machinebout/agent-file-check"
   },
   {
@@ -87167,7 +87160,7 @@
     "id": "agent-config-check",
     "name": "Agent Config Check",
     "author": "machinebout",
-    "description": "Check .mcp.json, settings.json hooks and permission rules, subagent and skill files for mistakes that make coding agents skip them. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Check Claude Code config in your vault: .mcp.json, settings.json hooks and permission rules, subagents and skills. Finds mistakes that make Claude Code silently skip them. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "machinebout/agent-config-check"
   },
   {
@@ -87869,6 +87862,13 @@
     "author": "eason",
     "description": "Connect direct children to folder indexes in the native graph. Choose independent roots and keep generated links out of ordinary notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "easonlin-x/eason-folder-map-core"
+  },
+  {
+    "id": "liber-stt",
+    "name": "Liber Voice",
+    "author": "Sudhanshu Chaudhary",
+    "description": "Cross-platform on-device speech-to-text (STT) dictation and audio transcription powered by Telegram TinyASR. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "sudh29/liber_voice"
   },
   {
     "id": "simple-note-width",
@@ -88788,6 +88788,13 @@
     "repo": "ignsm/monmot-obsidian"
   },
   {
+    "id": "notes-tracking-diagram",
+    "name": "Notes Tracking Diagram",
+    "author": "db-developer",
+    "description": "Turn values from your daily notes, such as steps, sleep or mood, into diagrams with lines, points and bars. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "db-developer/ts-notes-tracking-diagram"
+  },
+  {
     "id": "bases-cards-print",
     "name": "Bases Cards Print",
     "author": "FriDone",
@@ -88807,5 +88814,40 @@
     "author": "The Observatory",
     "description": "Find links and attachments that broke when you imported your notes, listed note by note, then check every repair and apply them all at once. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "observatory-agents/import-link-fixer"
+  },
+  {
+    "id": "expanded-latex-macros",
+    "name": "Expanded LaTeX Macros",
+    "author": "lit-punkpin",
+    "description": "Make sty files expands in every Markdown files so that they can be displayed in other environments. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lit-punkpin/expanded-latex-macros"
+  },
+  {
+    "id": "publictxt-remotes",
+    "name": "PublicTxt Remotes",
+    "author": "Jaysen Naidoo",
+    "description": "Follow any Markdown repo over git, see what changed, mirror or fork its pages into your vault with provenance, and fix links in the copied pages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "publictxt/obsidian-publictxt-remotes"
+  },
+  {
+    "id": "publictxt-facets",
+    "name": "PublicTxt Facets",
+    "author": "PublicTxt",
+    "description": "Browse any vault by collection, category, tag and rating: include or exclude with chips, live counts, page cards. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "publictxt/obsidian-publictxt-facets"
+  },
+  {
+    "id": "crosspoint-sync",
+    "name": "CrossPoint Sync",
+    "author": "Breno Barros",
+    "description": "Sync your reading progress, book metadata, and highlights from CrossPoint Sync into your vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "bhobarros/obsidian-crosspoint-sync"
+  },
+  {
+    "id": "fightclub-statblock-converter",
+    "name": "Fight Club 5e to Fantasy Statblock Conversion",
+    "author": "lordkriz",
+    "description": "Convert Fight Club 5e XML character exports into Fantasy Statblocks notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lordkriz/Fight-Club-5e-to-Fantasy-Statblock-Conversion"
   }
 ]
