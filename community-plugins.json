@@ -64486,7 +64486,7 @@
   {
     "id": "daystamp",
     "name": "Daystamp",
-    "author": "Alin AM Morosanu",
+    "author": "Alin Morosanu",
     "description": "Insert dates and times in your own formats from a calendar, a ribbon icon, commands or an inline trigger. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alin-morosanu/daystamp"
   },
@@ -66939,6 +66939,13 @@
     "author": "Masson17",
     "description": "Build a graph of concepts and materials from your notes and follow a personal learning route to any goal. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "darkildo/tropa"
+  },
+  {
+    "id": "readable",
+    "name": "Readable",
+    "author": "LyraGen",
+    "description": "Turn PDFs, scans, recordings and Office files into notes. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "lyra-gen/readable"
   },
   {
     "id": "clear-unused-attachment",
@@ -73731,6 +73738,13 @@
     "repo": "tanhahoseine-stack/Quran_teacher"
   },
   {
+    "id": "fleeting-notes-capture",
+    "name": "Fleeting Notes Capture",
+    "author": "duany",
+    "description": "快速记录闪念笔记，支持按月/周/年归档，支持手机端。 - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "duany2026/obsidian-fleeting-notes"
+  },
+  {
     "id": "flightclub-markdown",
     "name": "FlightClub Markdown",
     "author": "flight club",
@@ -74919,6 +74933,13 @@
     "author": "lochloch",
     "description": "Your notes are your timeline. Visualize dates and date ranges directly underneath your Markdown text. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lochloch/TimelineUnderlay"
+  },
+  {
+    "id": "argument-library",
+    "name": "Argument Library",
+    "author": "raiderj77",
+    "description": "Browse 240 original academic writing patterns by section and purpose, preview them, and insert them into an editable note. Works offline. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "raiderj77/obsidian-argument-library"
   },
   {
     "id": "painted-status-bar-stopwatch",
@@ -84660,7 +84681,7 @@
   {
     "id": "tasknotes-gantt-planner",
     "name": "TaskNotes Gantt Planner",
-    "author": "Alin AM Morosanu",
+    "author": "Alin Morosanu",
     "description": "Gantt chart, critical path and resource planning for TaskNotes projects. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alin-morosanu/tasknotes-gantt"
   },
@@ -85902,6 +85923,13 @@
     "author": "Christopher Baird",
     "description": "Send the dated tasks in your notes to your calendar. One payment, no subscription. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "norwaychris1/due-dates-to-calendar"
+  },
+  {
+    "id": "slides-unleashed",
+    "name": "Slides Unleashed",
+    "author": "Philip Müller",
+    "description": "Write presentations in Markdown and see them live. With themes, reusable components, citations, diagrams, and export to HTML and PDF. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "muelphil/markdown-slides-unleashed"
   },
   {
     "id": "sidebar-typer",
@@ -88832,7 +88860,7 @@
   {
     "id": "publictxt-facets",
     "name": "PublicTxt Facets",
-    "author": "PublicTxt",
+    "author": "Jaysen Naidoo",
     "description": "Browse any vault by collection, category, tag and rating: include or exclude with chips, live counts, page cards. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "publictxt/obsidian-publictxt-facets"
   },
@@ -88844,10 +88872,31 @@
     "repo": "bhobarros/obsidian-crosspoint-sync"
   },
   {
+    "id": "browser-for-mobile",
+    "name": "Browser for Mobile",
+    "author": "CJ Hauser",
+    "description": "An in-app web browser for Obsidian mobile: tabs, search, bookmarks, media capture, downloads and file saving, all inside the vault. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cloudcompile/browser-for-mobile"
+  },
+  {
     "id": "fightclub-statblock-converter",
     "name": "Fight Club 5e to Fantasy Statblock Conversion",
     "author": "lordkriz",
     "description": "Convert Fight Club 5e XML character exports into Fantasy Statblocks notes. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lordkriz/Fight-Club-5e-to-Fantasy-Statblock-Conversion"
+  },
+  {
+    "id": "party-trail",
+    "name": "Party Trail",
+    "author": "maxwell-plugins",
+    "description": "Turn any image into a campaign map that draws the party's route from your session notes, with filters, a timeline, and travel distances. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "maxwell-plugins/party-trail"
+  },
+  {
+    "id": "mini-games",
+    "name": "Mini Games",
+    "author": "denlev",
+    "description": "Small games in a tab: number tiles, motocross, match-3, pinball, falling blocks, a quiz, world flags and more. Works offline and saves your records. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "denlev/obsidian-mini-games"
   }
 ]
