@@ -8791,5 +8791,12 @@
     "repo": "zzhhch571/obsidian-clarity",
     "screenshot": "screenshot.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Breathing Room",
+    "author": "cerob",
+    "repo": "cerob/obsidian-breathing-room",
+    "screenshot": "screenshots/screenshot.webp",
+    "modes": ["dark", "light"]
   }
 ]

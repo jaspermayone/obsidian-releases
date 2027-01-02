@@ -84325,7 +84325,7 @@
     "id": "link-brain-actions",
     "name": "Light Web Archive",
     "author": "cybermist123",
-    "description": "Auto-sync Xiaohongshu (RedNote) and Bilibili favorites into AI-ready Markdown. Search inside images and videos, connect AI via MCP, and let AI leave local comments and timed danmaku. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "小红书、B 站收藏全自动同步。小红书存原图、视频、评论（楼中楼、图、语音）、附件。B站高清去水印。全文档、图片、视频免费本地 OCR转Markdown文档，高精度识别Mermaid、表格，AI友好。在 Obsidian 里像刷原平台一样逛收藏：封面瀑布流、图文轮播、本地视频与原弹幕,自己发弹幕/评论，AI也可发。MCP连AI,忘了的帖子AI也可召回。收藏即入库，入库可追溯。本地存储，代码全开源。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "cybermist123/light-web-archive"
   },
   {
@@ -84908,6 +84908,13 @@
     "author": "LaRosa Johnson",
     "description": "Moon phases, moon and sun signs, retrogrades and the Human Design Sun gate for your daily notes, calculated on your device. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "larosa217/sky-layer"
+  },
+  {
+    "id": "file-converter",
+    "name": "File Converter",
+    "author": "CJ Hauser",
+    "description": "Open a converter page that turns vault or device files into other formats: Markdown, HTML, text, CSV, JSON, YAML, images and Base64. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "cloudcompile/obsidian-file-converter"
   },
   {
     "id": "custom-ribbon-toolbar",
@@ -88426,7 +88433,7 @@
   {
     "id": "tinyasr-dictation",
     "name": "TinyASR Dictation",
-    "author": "hammtah",
+    "author": "Taha Hammadate",
     "description": "Dictate into your notes with fully local, on-device speech recognition. Record, stop, and the transcript is inserted at your cursor. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "hammtah/obsidian-tinyasr-dictation"
   },
@@ -88779,5 +88786,26 @@
     "author": "monmot",
     "description": "Send the vocabulary in a note to a Monmot collection, and save a word you select while reading. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ignsm/monmot-obsidian"
+  },
+  {
+    "id": "bases-cards-print",
+    "name": "Bases Cards Print",
+    "author": "FriDone",
+    "description": "Print the cards view of a base, or save it as PDF, with pictures, selectable text and no card cut between pages. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "fridone/bases-cards-print"
+  },
+  {
+    "id": "super-calendar",
+    "name": "Super Calendar",
+    "author": "HeyPlank",
+    "description": "月/周/日三视图日程日历：任务管理、条件日记模板、番茄钟与周月年统计。Monthly/weekly/daily calendar with tasks, daily-note templates, Pomodoro timer, and stats. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "heyplank/super-calendar"
+  },
+  {
+    "id": "import-link-fixer",
+    "name": "Import Link Fixer",
+    "author": "The Observatory",
+    "description": "Find links and attachments that broke when you imported your notes, listed note by note, then check every repair and apply them all at once. - This plugin has not been manually reviewed by Obsidian staff.",
+    "repo": "observatory-agents/import-link-fixer"
   }
 ]
